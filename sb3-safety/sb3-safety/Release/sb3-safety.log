@@ -1,0 +1,31 @@
+﻿  sb3-safety.cpp
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(160,7): warning C4552: "<": результат выражения не используется
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(170,10): warning C4552: "<": результат выражения не используется
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(175,10): warning C4552: "<": результат выражения не используется
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(262,10): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(263,39): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(263,20): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(264,39): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(264,20): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(265,36): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(265,17): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(266,36): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(266,17): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(283,39): warning C4305: аргумент: усечение из "__int64" в "DWORD"
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(283,39): warning C4309: аргумент: усечение константного значения
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(284,44): warning C4305: аргумент: усечение из "__int64" в "DWORD"
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(284,44): warning C4309: аргумент: усечение константного значения
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(325,22): warning C4244: =: преобразование "double" в "FLOAT", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(495,11): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(495,36): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(650,67): warning C4244: =: преобразование "DWORD" в "char", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(714,76): warning C4554: ">>": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(714,67): warning C4244: =: преобразование "unsigned long" в "char", возможна потеря данных
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(730,76): warning C4554: ">>": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(730,102): warning C4554: "<<": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+C:\sb3-safety\sb3-safety\sb3-safety.cpp(730,67): warning C4244: =: преобразование "unsigned long" в "char", возможна потеря данных
+  Создание кода
+  Previous IPDB not found, fall back to full compilation.
+  All 24 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Создание кода завершено
+  sb3-safety.vcxproj -> C:\sb3-safety\Release\sb3-safety.exe
