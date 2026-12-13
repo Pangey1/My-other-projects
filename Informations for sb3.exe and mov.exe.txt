@@ -1,0 +1,8 @@
+sb3.exe lasts 4 minutes, Xicanium.exe lasts 14 minutes (almost 15), mov.exe lasts 6 minutes, and nbt lasts approximately 6 to 6:30 minutes; I am not responsible for any damage caused by my trojans.
+
+Made by Pangey1 (@Sergey2026)
+I made this malwares in C++!
+
+This is my new malwares!
+
+:]
