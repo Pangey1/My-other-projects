@@ -1,0 +1,11 @@
+﻿  Xicanium-safety.cpp
+C:\Xicanium-safety\Xicanium-safety\Xicanium-safety.cpp(370,46): warning C4293: <<: отрицательное или слишком большое смещение; поведение не определено
+C:\Xicanium-safety\Xicanium-safety\Xicanium-safety.cpp(400,46): warning C4293: <<: отрицательное или слишком большое смещение; поведение не определено
+C:\Xicanium-safety\Xicanium-safety\Xicanium-safety.cpp(543,50): warning C4554: ">>": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+C:\Xicanium-safety\Xicanium-safety\Xicanium-safety.cpp(588,46): warning C4293: <<: отрицательное или слишком большое смещение; поведение не определено
+C:\Xicanium-safety\Xicanium-safety\Xicanium-safety.cpp(720,26): warning C4244: инициализация: преобразование "INT" в "FLOAT", возможна потеря данных
+  Создание кода
+  Previous IPDB not found, fall back to full compilation.
+  All 41 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Создание кода завершено
+  Xicanium-safety.vcxproj -> C:\Xicanium-safety\Release\Xicanium-safety.exe
